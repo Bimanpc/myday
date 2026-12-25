@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <title>Ημέρα εβδομάδας – switch</title>
+</head>
+<body>
+  <h1>Σημερινή ημέρα</h1>
+  <div id="out"></div>
+
+  <script>
+    var d = new Date();
+    var myDay = d.getDay();   // 0 = Κυριακή ... 6 = Σάββατο
+
+    var msg;
+    switch (myDay) {
+      case 1:
+        msg = "Δευτέρα";
+        break;
+      case 2:
+        msg = "Τρίτη";
+        break;
+      case 3:
+        msg = "Τετάρτη";
+        break;
+      case 4:
+        msg = "Πέμπτη";
+        break;
+      case 5:
+        msg = "Παρασκευή";
+        break;
+      default:
+        msg = "Καλό Σαββατοκύριακο";
+        break;
+    }
+
+    document.getElementById("out").textContent = msg;
+  </script>
+</body>
+</html>
